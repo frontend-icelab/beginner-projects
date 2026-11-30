@@ -1,0 +1,120 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+:root {
+    --MAIN-BG: hsl(47, 88%, 63%);
+}
+
+@font-face {
+    font-family: "Figtree";
+    src: url("./assets/fonts/Figtree-VariableFont_wght.ttf") format("truetype");
+    font-weight: 300 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+body {
+    font-family: "Figtree", sans-serif;
+    font-weight: 500;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: var(--MAIN-BG);
+}
+
+.main-article {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: hsl(0, 0%, 100%);
+    max-width: 320px;
+    padding: 1.5rem 1.5rem 1rem 1.5rem;
+    border-radius: 20px;
+    border: 1px solid hsl(0, 0%, 7%);
+    box-shadow: 8px 8px 0px hsl(0, 0%, 7%);
+}
+
+.main-article-header {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.main-article-paragraph {
+    margin-top: 1rem;
+    color: hsl(0, 0%, 42%);
+    font-size: 0.85rem;
+    line-height: 1.4;
+}
+
+.main-article-footer {
+    display: flex;
+    align-self: flex-start;
+    align-items: center;
+    margin-top: 1.2rem;
+    gap: 0.8rem;
+}
+
+.header-image {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.header-learning-tag {
+    background-color: var(--MAIN-BG);
+    font-weight: 800;
+    padding: 0.35rem 0.75rem;
+    border-radius: 5px;
+    margin-top: 0.8rem;
+    font-size: 0.8rem;
+    align-self: flex-start;
+}
+
+.header-note {
+    font-size: 0.75rem;
+}
+
+.header-heading {
+    margin-top: 0.2rem;
+    font-size: 1.22rem;
+}
+
+.header-heading a {
+    text-decoration: none;
+    color: inherit;
+    transition: color 0.2s ease;
+}
+
+.header-heading a:hover, .header-heading a:focus-visible {
+    color: var(--MAIN-BG);
+}
+
+.header-heading a:focus-visible {
+    outline: 2px solid var(--MAIN-BG);
+    outline-offset: 4px;
+    border-radius: 4px;
+}
+
+.footer-image {
+    width: 2rem;
+    height: 2rem;
+}
+
+.footer-name {
+    font-weight: 800;
+    font-size: 0.9rem;
+}
