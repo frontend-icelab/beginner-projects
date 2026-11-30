@@ -11,6 +11,7 @@ My solutions to [Frontend Mentor](https://www.frontendmentor.io) challenges, org
 | Challenge | Code | Live Demo | Key Concepts |
 | :--- | :--- | :--- | :--- |
 | QR code component | [View Code](./Newbie/qr-code-component-main) | [Live Site](https://frontend-icelab.github.io/beginner-projects/Newbie/qr-code-component-main/)| Semantic HTML5 Markup, CSS Box Model, CSS Flexbox, mobile-first approach |
+| Blog preview card | [View Code](./Newbie/blog-preview-card-main) | [Live Site](https://frontend-icelab.github.io/beginner-projects/Newbie/blog-preview-card-main/) | Semantic HTML5 Markup, CSS Box Model, CSS Flexbox, mobile-first approach, Keyboard and screen reader accessibility |
 
 ## Tech stack
 
