@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="main.css">
+  
+  <title>Results summary component</title>
+
+</head>
+<body>
+  <main>
+    <section class="main-result" aria-labelledby="your-result">
+      <h1 class="main-result-heading" id="your-result">Your Result</h1>
+      <div class="main-result-score">
+        <span class="main-result-score-current">76</span> 
+        <span class="main-result-score-total">of 100</span>
+      </div>
+      <h2 class="main-result-feedback">Great</h2>
+      <p class="main-result-paragraph">You scored higher than 65% of the people who have taken these tests.</p>
+    </section>
+    <section class="main-summary" aria-labelledby="summary">
+      <h2 class="main-summary-heading" id="summary">Summary</h2>
+      <ul class="main-summary-list">
+        <li class="main-summary-list-item reaction-background">
+          <span class="list-item-container">
+            <img src="assets/images/icon-reaction.svg" alt="" width="20" height="20">
+            <span class="reaction-text">Reaction</span>
+          </span>
+          <span class="list-item-result">
+            <span>80</span>
+            <span class="list-item-total">/ 100</span>
+          </span>
+        </li>
+        <li class="main-summary-list-item memory-background">
+          <span class="list-item-container">
+            <img src="assets/images/icon-memory.svg" alt="" width="20" height="20">
+            <span class="memory-text">Memory</span>
+          </span>
+          <span class="list-item-result">
+            <span>92</span> 
+            <span class="list-item-total">/ 100</span>
+          </span>
+        </li>
+        <li class="main-summary-list-item verbal-background">
+          <span class="list-item-container">
+            <img src="assets/images/icon-verbal.svg" alt="" width="20" height="20">
+            <span class="verbal-text">Verbal</span>
+          </span>
+          <span class="list-item-result">
+            <span>61</span> 
+            <span class="list-item-total">/ 100</span>
+          </span>
+        </li>
+        <li class="main-summary-list-item visual-background">
+          <span class="list-item-container">
+            <img src="assets/images/icon-visual.svg" alt="" width="20" height="20">
+            <span class="visual-text">Visual</span>
+          </span>
+          <span class="list-item-result">
+            <span>73</span> 
+            <span class="list-item-total">/ 100</span>
+          </span>
+        </li>
+      </ul>
+      <button class="summary-button" type="button">Continue</button>
+    </section>
+  </main>
+</body>
+</html>
