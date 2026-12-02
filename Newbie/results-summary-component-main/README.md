@@ -23,7 +23,7 @@ This project is a results summary component with its own mobile and desktop layo
 
 This is the screenshot of the desktop layout:
 
-![Screenshot of results summary component]("assets/images/screenshot.png")
+![Screenshot of results summary component](./assets/images/screenshot.png)
 
 
 ### Links
